@@ -1,0 +1,14 @@
+{"timestamp":"2025-11-25T17:11:28.637772Z","level":"info","event":"DAG bundles loaded: dags-folder, example_dags","logger":"airflow.dag_processing.bundles.manager.DagBundlesManager","filename":"manager.py","lineno":179}
+{"timestamp":"2025-11-25T17:11:28.637992Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/weather_etl_dag.py","logger":"airflow.models.dagbag.DagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2025-11-25T17:11:28.643963Z","level":"warning","event":"The `airflow.decorators.dag` attribute is deprecated. Please use `'airflow.sdk.dag'`.","category":"DeprecatedImportWarning","filename":"/opt/airflow/dags/weather_etl_dag.py","lineno":2,"logger":"py.warnings"}
+{"timestamp":"2025-11-25T17:11:28.644007Z","level":"warning","event":"The `airflow.decorators.task` attribute is deprecated. Please use `'airflow.sdk.task'`.","category":"DeprecatedImportWarning","filename":"/opt/airflow/dags/weather_etl_dag.py","lineno":2,"logger":"py.warnings"}
+{"timestamp":"2025-11-25T17:11:28.644028Z","level":"warning","event":"The `airflow.hooks.base.BaseHook` attribute is deprecated. Please use `'airflow.sdk.bases.hook.BaseHook'`.","category":"DeprecatedImportWarning","filename":"/opt/airflow/dags/weather_etl_dag.py","lineno":9,"logger":"py.warnings"}
+{"timestamp":"2025-11-25T17:11:28.651724Z","level":"info","event":"Task instance is in running state","logger":"task.stdout"}
+{"timestamp":"2025-11-25T17:11:28.651827Z","level":"info","event":" Previous state of the Task instance: TaskInstanceState.QUEUED","logger":"task.stdout"}
+{"timestamp":"2025-11-25T17:11:28.651922Z","level":"info","event":"Current task name:load_data","logger":"task.stdout"}
+{"timestamp":"2025-11-25T17:11:28.651980Z","level":"info","event":"Dag name:bay_area_weather_etl","logger":"task.stdout"}
+{"timestamp":"2025-11-25T17:11:28.655849Z","level":"info","event":"Appended data to existing log file: /opt/airflow/logs/bay_area_weather_log.csv","logger":"unusual_prefix_fcd89cdc9702e60e8b6b3cad70ff90f62b2e324c_weather_etl_dag","filename":"weather_etl_dag.py","lineno":99}
+{"timestamp":"2025-11-25T17:11:28.656020Z","level":"info","event":"Done. Returned value was: None","logger":"airflow.task.operators.airflow.providers.standard.decorators.python._PythonDecoratedOperator","filename":"python.py","lineno":215}
+{"timestamp":"2025-11-25T17:11:28.660107Z","level":"info","event":"Task instance in success state","logger":"task.stdout"}
+{"timestamp":"2025-11-25T17:11:28.660160Z","level":"info","event":" Previous state of the Task instance: TaskInstanceState.RUNNING","logger":"task.stdout"}
+{"timestamp":"2025-11-25T17:11:28.660233Z","level":"info","event":"Task operator:<Task(_PythonDecoratedOperator): load_data>","logger":"task.stdout"}
